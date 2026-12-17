@@ -12,7 +12,7 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/team23/pydantic-partial"
+Repository = "https://github.com/ddanier/pydantic-partial"
 
 [dependency-groups]
 dev = [
